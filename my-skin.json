@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "my-skin",
+  "name": "My skin",
+  "layout": "classic",
+  "version": 1,
+  "colors": {
+    "background": "#000000",
+    "surface": "#595959",
+    "cardBorder": "#ffffff",
+    "accent": "#700000",
+    "accentDark": "#6e0000",
+    "secondary": "#0033cc"
+  },
+  "layoutGraph": {
+    "browse": {
+      "hidden": [
+        "caption",
+        "row"
+      ]
+    }
+  }
+}

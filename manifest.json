@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "name": "My skin pack",
+  "skins": [
+    {
+      "id": "my-skin",
+      "name": "My skin",
+      "url": "https://mazzonebaird-cell.github.io/cinemahq-skins/my-skin.json",
+      "version": 1
+    }
+  ]
+}
