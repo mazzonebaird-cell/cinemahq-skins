@@ -5,7 +5,7 @@
     {
       "id": "my-skin",
       "name": "My skin",
-      "url": "https://mazzonebaird-cell.github.io/cinemahq-skins/my-skin.json",
+      "url": "https://raw.githubusercontent.com/mazzonebaird-cell/cinemahq-skins/main/my-skin.json",
       "version": 1
     }
   ]
